@@ -1,0 +1,58 @@
+{
+  "version": "v1.0",
+  "game": "Nobunaga no Yabou - Tendou with Power-Up Kit (Japan) PCSG00112",
+  "asset": {
+    "name": "Nobunaga_Tendou_PK_Vita_KO_v1.0.zip",
+    "size": 175059410,
+    "md5": "e9f77924e85a69fcd4da399239eff27c",
+    "sha1": "305e7b6efa48a52e604d8413695c2dead3f61d17",
+    "sha256": "6b73a11d64370dd071d08595b2ea2c139579048e134fb449abb7f8a9e87e2c2e"
+  },
+  "files": [
+    {
+      "path": "eboot.bin",
+      "source_md5": "f77e87ed3df4cdcfa97357c103b3119a",
+      "result_md5": "3a72c5a172f3b1b2d073d874b158f88d"
+    },
+    {
+      "path": "media/graphres_grp.bin",
+      "source_md5": "aeadc3669cda3f0185be9dda3ecc282f",
+      "result_md5": "906603edaa2e518542b1344119f2257b"
+    },
+    {
+      "path": "media/graphres_scenario.bin",
+      "source_md5": "93e2dc14558d2ed7769c6e1c5a3767bd",
+      "result_md5": "600d24521d815cf1ca967dda0bfca57b"
+    },
+    {
+      "path": "movie/ED.n13",
+      "source_md5": "dd37a175d0c735f6765bcb0dbe2216cd",
+      "result_md5": "08946a9dbf841807918f8c1fc6dc4418"
+    },
+    {
+      "path": "movie/OP.n13",
+      "source_md5": "428b8fda5c41b1ee18e01fec376ad4cc",
+      "result_md5": "46d303f01482c17f036bbdf525877a8d"
+    },
+    {
+      "path": "movie/THEME.n13",
+      "source_md5": "fd7dadf1b0a7140905f9a267a0e01121",
+      "result_md5": "68719ab6048f523e86d93558f970faaf"
+    },
+    {
+      "path": "msg/BFILE.n13",
+      "source_md5": "e457a251dfad67c19a2ec356dc0c5e93",
+      "result_md5": "c10fb956df4e17fc9971db63445f6318"
+    },
+    {
+      "path": "msg/JOINT.n13",
+      "source_md5": "f87c9e62a9ec1a0cbd1365b02a234c0e",
+      "result_md5": "0233725c4368102e6cc6280dbd77b4d0"
+    },
+    {
+      "path": "msg/n13_root.n13",
+      "source_md5": "45c57c06956465d7c5a44a8ab756e314",
+      "result_md5": "c4ba5e9d1761ae54be043a5e453af9e0"
+    }
+  ]
+}

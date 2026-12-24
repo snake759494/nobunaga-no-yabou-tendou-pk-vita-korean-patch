@@ -1,0 +1,9 @@
+base/
+work/
+*.bin
+*.n13
+*.xdelta
+*.zip
+*.ttf
+*.exe
+__pycache__/
